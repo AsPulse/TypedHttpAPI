@@ -1263,10 +1263,10 @@ run-parallel@^1.1.9:
   dependencies:
     queue-microtask "^1.2.2"
 
-runtypes@^6.6.0:
-  version "6.6.0"
-  resolved "https://registry.yarnpkg.com/runtypes/-/runtypes-6.6.0.tgz#48e353d8b0f641ab5ec5d80fa96dd7bd41ea3281"
-  integrity sha512-ddM7sgB3fyboDlBzEYFQ04L674sKjbs4GyW2W32N/5Ae47NRd/GyMASPC2PFw8drPHYGEcZ0mZ26r5RcB8msfQ==
+runtypes@^7.0.0:
+  version "7.1.0"
+  resolved "https://registry.yarnpkg.com/runtypes/-/runtypes-7.1.0.tgz#6e556b354df53a1c49cfe788b76c5b9f96581f11"
+  integrity sha512-Qwj8L6GGYEzup4dTGONPz0co007L60ti8EpGUa5cVN2GYAbXpFW36XP0MqhHEbd2PAsgiuEmZLAgiHCp0KK6tw==
 
 safe-regex2@^2.0.0:
   version "2.0.0"
